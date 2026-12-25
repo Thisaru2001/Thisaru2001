@@ -29,7 +29,28 @@
 ## About Me
 
 I'm an undergraduate Computer Science student building across the full stack — from web and mobile applications to machine learning models and low-level security tooling. My interests sit at the intersection of **software engineering, applied AI/ML, computational science, and cybersecurity**.
+<br>
 
+<div align="center">
+
+  <a href="https://www.youtube.com/@3in1Science">
+    <img src="https://img.shields.io/badge/YOUTUBE-3in1%20Science-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
+  </a>
+
+  <h3>🎥 Science, Technology & Knowledge</h3>
+
+  <p>
+    Explore my YouTube channel, <b>3in1 Science</b>, where I share
+    interesting content and knowledge.
+  </p>
+
+  <a href="https://www.youtube.com/@3in1Science">
+    <img src="https://img.shields.io/badge/Subscribe%20to%20My%20Channel-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
+  </a>
+
+</div>
+
+<br>
 ```yaml
 role: Full Stack Developer & CS Undergraduate
 currently_building: Full stack web & mobile applications
