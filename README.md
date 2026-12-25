@@ -1,3 +1,4 @@
+```markdown
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050914,50:0B1F3A,100:0EA5E9&height=230&section=header&text=THISARU%20NIWANTHA&fontSize=48&fontColor=E6F6FF&animation=fadeIn&fontAlignY=50"/>
@@ -29,6 +30,20 @@
 ## About Me
 
 I'm an undergraduate Computer Science student building across the full stack — from web and mobile applications to machine learning models and low-level security tooling. My interests sit at the intersection of **software engineering, applied AI/ML, computational science, and cybersecurity**.
+
+<br>
+
+<div align="center">
+
+### 🎥 YouTube Channel
+
+<a href="https://www.youtube.com/@3in1Science">
+<img src="https://img.shields.io/badge/3in1%20Science-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
+</a>
+
+</div>
+
+<br>
 
 ```yaml
 role: Full Stack Developer & CS Undergraduate
@@ -135,3 +150,4 @@ interests:
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,50:0B1F3A,100:050914&height=120&section=footer"/>
 </div>
+```
